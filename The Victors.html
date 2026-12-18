@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wintercrest of Triumph – Code Check</title>
+<meta name="claude:search" content="Snow-themed code check page for Wintercrest of Triumph. Enter a valid registration code to see a welcome message with the character name; a wrong code reveals nothing. Icy blue look with a cartoon title, a snowy white card and a yellow button, like a roster or Victors site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg1:#e6f3ff;--bg2:#c9e4fb;--card:#f7fbff;--edge:#a9d0f2;--ink:#1d2f6f;--blue:#3f7fd6;--soft:#e8f2fd;--gold:#fbd56b;--gold2:#e9b93c;--bad:#c0392b}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#16233f;--bg2:#0f1a30;--card:#1c2c4d;--edge:#3a5a92;--ink:#e8f0ff;--blue:#8db8ff;--soft:#243759;--bad:#ff8a7a}}
+:root[data-theme="dark"]{--bg1:#16233f;--bg2:#0f1a30;--card:#1c2c4d;--edge:#3a5a92;--ink:#e8f0ff;--blue:#8db8ff;--soft:#243759;--bad:#ff8a7a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:"Fredoka","Trebuchet MS",system-ui,sans-serif;color:var(--ink);
+background:linear-gradient(180deg,var(--bg1),var(--bg2));display:flex;justify-content:center;padding:28px 16px;position:relative;overflow-x:hidden}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:0}
+.snow i{position:absolute;top:-10px;width:6px;height:6px;border-radius:50%;background:#fff;opacity:.8;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) translateX(20px)}}
+@media (prefers-reduced-motion:reduce){.snow{display:none}}
+main{position:relative;z-index:1;width:100%;max-width:440px;text-align:center}
+.tag{display:inline-block;background:var(--card);border:1px solid var(--edge);border-radius:20px;padding:4px 14px;font-size:.8rem;font-weight:600}
+h1{margin:14px 0 22px;font-size:2.5rem;line-height:1.05;font-weight:700;color:var(--ink);
+text-shadow:2px 2px 0 var(--edge),-1px -1px 0 #fff3}
+h1 small{display:block;font-size:1.2rem;color:var(--blue);text-shadow:none}
+.card{position:relative;background:var(--card);border:3px solid var(--edge);border-radius:26px;padding:34px 22px 26px;box-shadow:0 8px 24px #3f7fd633}
+.card::before{content:"";position:absolute;left:12px;right:12px;top:-12px;height:22px;border-radius:20px;background:#fff;box-shadow:0 6px 0 #fff,0 3px 8px #3f7fd622}
+label{font-weight:600;color:var(--blue);display:block;margin-bottom:10px}
+input{width:100%;font:inherit;font-size:1.4rem;text-align:center;text-transform:uppercase;letter-spacing:.12em;padding:14px;border-radius:16px;border:2px solid var(--edge);background:var(--soft);color:var(--ink);outline:none}
+input:focus{border-color:var(--blue)}
+button{margin-top:16px;font:inherit;font-weight:700;font-size:1.1rem;color:#1d2f6f;background:var(--gold);border:2px solid var(--gold2);border-radius:16px;padding:10px 34px;cursor:pointer;box-shadow:0 4px 0 var(--gold2)}
+button:active{transform:translateY(2px);box-shadow:0 2px 0 var(--gold2)}
+#out{margin-top:20px;min-height:70px}
+.res{background:var(--soft);border:2px solid var(--edge);border-radius:18px;padding:16px}
+.res .c{color:var(--blue);font-weight:700;letter-spacing:.1em}
+.res .n{font-size:1.8rem;font-weight:700;margin-top:2px;overflow-wrap:anywhere}
+.err{color:var(--bad);font-weight:600}
+.res .w{margin-top:10px;font-weight:600}
+.letter{text-align:left;background:var(--card);border:2px solid var(--gold2);padding:22px 16px;box-shadow:0 4px 12px #3f7fd622}
+.lh{font-size:1.4rem;font-weight:700;text-align:center;color:var(--blue)}
+.ls{font-size:.75rem;text-align:center;opacity:.85;border-bottom:2px dashed var(--edge);padding-bottom:12px;margin-bottom:14px}
+.ld{font-weight:700;font-size:1.15rem}
+.letter .w{font-weight:500;line-height:1.55;margin:10px 0 16px}
+.lt{font-weight:700;color:var(--blue)}
+.lre{font-weight:600;font-size:.85rem;margin-bottom:10px}
+.lp{margin:10px 0;line-height:1.55;font-weight:500;font-size:.95rem;text-align:justify;text-justify:inter-word;hyphens:none;overflow-wrap:normal}
+.lsg{margin-top:16px}
+.lorg{font-size:.8rem;opacity:.8}
+.seal{display:inline-block;margin-top:16px;border:2px solid var(--gold2);background:var(--gold);color:#1d2f6f;border-radius:20px;padding:4px 14px;font-weight:700;font-size:.85rem;transform:rotate(-3deg)}
+</style>
+</head>
+<body>
+<div class="snow" id="snow" aria-hidden="true"></div>
+<main>
+<span class="tag">Closed Agency 2026</span>
+<h1><small>❄ code check ❄</small>Wintercrest of Triumph</h1>
+<div class="card">
+<label for="q">Enter your registration code</label>
+<input id="q" placeholder="KODE" autocomplete="off" autocapitalize="characters" spellcheck="false">
+<button id="go" type="button">Check</button>
+<div id="out" aria-live="polite"></div>
+</div>
+</main>
+<script>
+const D={"UCL15":"Jude Bellingham","KQW29":"Fermin Lopez","JDB03":"Arda Guler","SGR28":"Lamine Yamal","AM093":"Marc Marquez","NCP10":"Nico Paz","DOW28":"Matthew Schaefer","FCB05":"Pau Cubarsi","ZZZ47":"Pablo Gavi","MCY09":"Erling Haaland","CBD25":"Connor Bedard","SHI12":"Yuji Nishida","PDY21":"Paulo Dybala","GAE10":"Eileen Gu","DMC92":"Arvid Lindblad","LN4":"Lando Norris","MDM16":"Mitch Marner","PCB07":"Faris Abdul Hafizh","GHA77":"Lionel Messi","KFR10":"Dani Martinez","KHG77":"Macklin Celebrini","BAD34":"Diamant Blazi","TSA17":"Julián Alvarez","BNI09":"Rafael Struick","TJK56":"Kimi Antonelli","KIA87":"Alexandra Ignatova","ESH29":"Michael Olise","MPT10":"Mariano Peralta","VAO88":"Vasilisa Kaganovskaia","AMI33":"Ami Nakai","BSL17":"Beckett Sennecke","KX057":"Xavi Espart","KHA99":"Kai Havertz","AKA12":"Oscar Piastri","JNT77":"Anthony Sinisuka Ginting","YK376":"Yuki Ishikawa","KM010":"UNDECIDED","ARS09":"Martin Odeegard"};
+const q=document.getElementById('q'),out=document.getElementById('out');
+function check(){
+  const v=q.value.replace(/\s+/g,'').toUpperCase();
+  out.textContent='';
+  if(!v)return;
+  if(Object.prototype.hasOwnProperty.call(D,v)){
+    const r=document.createElement('div');r.className='res';
+    const c=document.createElement('div');c.className='c';c.textContent=v;
+    const n=document.createElement('div');n.className='n';n.textContent=D[v];
+    const w=document.createElement('div');w.className='w';
+    w.textContent=D[v]==='UNDECIDED'?'Congratulations! Welcome to the team, we\u2019re glad to have you on the roster and excited to have you with us! However, your slot is still UNDECIDED. Please confirm which character you\u2019d like to claim for the roster via PM to the page.':'Congratulations, '+D[v]+'! Welcome to the team, glad to have you on the roster and excited to have you with us!';
+    r.className='res letter';
+    const mk=(t,cl,tx)=>{const e=document.createElement(t);e.className=cl;e.textContent=tx;return e;};
+    const und=D[v]==='UNDECIDED';
+    const nm=und?'Victor':D[v];
+    const P=und?['We are pleased to inform you that your registration has been reviewed and approved, and that you have been accepted into the roster of Wintercrest of Triumph. Congratulations, and welcome to the team. We are glad to have you with us and excited for the season ahead.','However, your slot is still UNDECIDED. To finalize your place on the roster, please confirm which character you would like to claim via PM to the page.','Once your character is confirmed, we will complete your registration and officially welcome you to the roster.']:['We are delighted to inform you that your registration has been reviewed and approved. It is our pleasure to officially accept you, '+nm+', into the roster of Wintercrest of Triumph.','Your place has been confirmed under registration code '+v+'. We are glad to have you on the roster and excited to have you with us.','Please prepare your account according to the requirements listed under Recruitment. Once all steps are completed and your verification is confirmed, you will be officially part of the roster.'];
+    r.append(mk('div','lh','Wintercrest of Triumph'),mk('div','ls','Closed Agency 2026 \u00b7 Official Letter of Acceptance'),mk('div','lre','Re: Roster Acceptance \u2013 Closed Agency 2026'),mk('div','ld',und?'Dear Victor,':'Dear '+D[v]+','),...P.map(t=>mk('p','lp',t)),mk('div','lsg','Yours sincerely,'),mk('div','lt','The Coaches'),mk('div','lorg','Wintercrest of Triumph'),mk('div','seal','Roster Code: '+v));
+    out.appendChild(r);
+  }else{
+    const e=document.createElement('div');e.className='err';e.textContent='Invalid code. Please check your spelling.';out.appendChild(e);
+  }
+}
+document.getElementById('go').onclick=check;
+q.addEventListener('keydown',e=>{if(e.key==='Enter')check();});
+q.addEventListener('input',()=>{out.textContent='';});
+const s=document.getElementById('snow');
+for(let i=0;i<28;i++){const d=document.createElement('i');d.style.left=Math.random()*100+'%';const z=3+Math.random()*5;d.style.width=d.style.height=z+'px';d.style.animationDuration=(8+Math.random()*10)+'s';d.style.animationDelay=(-Math.random()*14)+'s';s.appendChild(d);}
+</script>
+</body>
+</html>
